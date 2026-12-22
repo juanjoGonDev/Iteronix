@@ -24,8 +24,8 @@ importers:
         specifier: ^1.17.0
         version: 1.20.0(typescript@5.9.3)
       dotenv:
-        specifier: 17.2.3
-        version: 17.2.3
+        specifier: 18.0.10
+        version: 18.0.10
       lru-cache:
         specifier: ^11.2.6
         version: 11.6.0
@@ -1593,9 +1593,10 @@ packages:
   devtools-protocol@0.0.1534754:
     resolution: {integrity: sha512-26T91cV5dbOYnXdJi5qQHoTtUoNEqwkHcAyu/IKtjIAxiEqPMrDiRkDOPWVsGfNZGmlQVHQbZRSjD8sxagWVsQ==}
 
-  dotenv@17.2.3:
-    resolution: {integrity: sha512-JVUnt+DUIzu87TABbhPmNfVdBDt18BLOWjMUFJMSi/Qqg7NTYtabbvSNJGOJ7afbRuv9D/lngizHtP7QyLQ+9w==}
+  dotenv@18.0.10:
+    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
     engines: {node: '>=12'}
+    hasBin: true
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -4230,7 +4231,7 @@ snapshots:
 
   devtools-protocol@0.0.1534754: {}
 
-  dotenv@17.2.3: {}
+  dotenv@18.0.10: {}
 
   dunder-proto@1.0.1:
     dependencies:
